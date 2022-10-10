@@ -18,7 +18,7 @@ Welcome to the [repo-template](https://github.com/cheekur-coders/repo-template) 
 | Alpha Build | | |
 | Beta Build | | |
 | User Manual | | |
-| Wrap-up | | |
+| Wrap up | | |
 
 ## Documentation
 - [ ] **Requirements**
@@ -26,6 +26,6 @@ Welcome to the [repo-template](https://github.com/cheekur-coders/repo-template) 
 - [ ] **Low-Level Design**
 - [ ] **Test Plans**
 - [ ] **Bug Triage**
-- [ ] **Bild Tracker**
+- [ ] **Build Tracker**
 - [ ] **User Manual**
 - [ ] **Wrap Up**
