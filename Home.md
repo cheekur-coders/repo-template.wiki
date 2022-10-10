@@ -21,11 +21,11 @@ Welcome to the [repo-template](https://github.com/cheekur-coders/repo-template) 
 | Wrap up | | |
 
 ## Documentation
-- [ ] **Requirements**
-- [ ] **High-Level Design**
-- [ ] **Low-Level Design**
-- [ ] **Test Plans**
-- [ ] **Bug Triage**
-- [ ] **Build Tracker**
-- [ ] **User Manual**
-- [ ] **Wrap Up**
+- [ ] [**Requirements**](https://github.com/cheekur-coders/repo-template/wiki/Requirements)
+- [ ] [**High-Level Design**](https://github.com/cheekur-coders/repo-template/wiki/High-Level-Design)
+- [ ] [**Low-Level Design**](https://github.com/cheekur-coders/repo-template/wiki/Low-Level-Design)
+- [ ] [**Test Plans**](https://github.com/cheekur-coders/repo-template/wiki/Test-Plans)
+- [ ] [**Bug Triage**](https://github.com/cheekur-coders/repo-template/wiki/Bug-Triage)
+- [ ] [**Build Tracker**](https://github.com/cheekur-coders/repo-template/wiki/Build-Tracker)
+- [ ] [**User Manual**](https://github.com/cheekur-coders/repo-template/wiki/User-Manual)
+- [ ] [**Wrap Up**](https://github.com/cheekur-coders/repo-template/wiki/Wrap-Up)
